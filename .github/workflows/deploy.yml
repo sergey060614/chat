@@ -4,6 +4,10 @@ on:
   push:
     branches: [ main, master ]
 
+# Добавляем права на запись контента для робота GitHub Actions
+permissions:
+  contents: write
+
 jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
@@ -12,7 +16,6 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Install and Build Frontend
-        # Говорим экшену работать внутри папки frontend
         working-directory: ./frontend
         run: |
           npm install
@@ -21,4 +24,4 @@ jobs:
       - name: Deploy to GitHub Pages
         uses: JamesIves/github-pages-deploy-action@v4
         with:
-          folder: frontend/dist # Путь к собранной папке фронтенда
+          folder: frontend/dist
