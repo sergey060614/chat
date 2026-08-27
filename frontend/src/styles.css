@@ -1,0 +1,35 @@
+* { box-sizing: border-box; font-family: Arial, sans-serif; margin: 0; padding: 0; }
+body { background: #f0f2f5; display: flex; justify-content: center; align-items: center; height: 100vh; }
+
+.hidden { display: none !important; }
+.error-text { color: #e91e63; font-size: 13px; margin: 8px 0; font-weight: bold; }
+
+/* Модальное окно */
+.modal { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.6); display: flex; justify-content: center; align-items: center; z-index: 10; }
+.modal-content { background: white; padding: 30px; border-radius: 8px; text-align: center; width: 320px; box-shadow: 0 4px 15px rgba(0,0,0,0.2); }
+.modal-content h3 { margin-bottom: 15px; color: #333; }
+.modal-content input { width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 4px; outline: none; }
+.modal-content button { width: 100%; padding: 10px; background: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer; font-size: 16px; }
+.modal-content button:hover { background: #0056b3; }
+
+/* Интерфейс чата */
+.chat-container { display: flex; width: 900px; height: 600px; background: white; border-radius: 8px; box-shadow: 0 5px 20px rgba(0,0,0,0.1); overflow: hidden; }
+.users-panel { width: 260px; border-right: 1px solid #e0e0e0; background: #f8f9fa; padding: 20px; overflow-y: auto; }
+.users-panel h4 { margin-bottom: 15px; color: #495057; border-bottom: 2px solid #dee2e6; padding-bottom: 5px; }
+.users-panel ul { list-style: none; }
+.users-panel li { padding: 10px; border-bottom: 1px solid #edf2f7; font-size: 15px; color: #333; }
+.users-panel li.current-user { font-weight: bold; color: #007bff; }
+
+.chat-main { flex: 1; display: flex; flex-direction: column; background: #ffffff; }
+.messages-container { flex: 1; padding: 20px; overflow-y: auto; background: #fdfdfd; display: flex; flex-direction: column; gap: 12px; }
+
+/* Стили выравнивания сообщений */
+.message-wrapper { display: flex; flex-direction: column; max-width: 70%; padding: 10px 14px; border-radius: 8px; line-height: 1.4; word-break: break-word; }
+.message-wrapper.my-message { align-self: flex-end; background: #dcf8c6; border: 1px solid #c7edac; }
+.message-wrapper.other-message { align-self: flex-start; background: #f1f0f0; border: 1px solid #e2e2e2; }
+
+.message-meta { font-size: 12px; color: #65676b; margin-bottom: 4px; font-weight: bold; }
+.message-text { font-size: 15px; color: #050505; }
+
+.chat-input-area { padding: 15px; border-top: 1px solid #e0e0e0; background: #f8f9fa; }
+.chat-input-area input { width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 6px; outline: none; font-size: 15px; }

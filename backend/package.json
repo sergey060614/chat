@@ -1,0 +1,13 @@
+{
+  "name": "corporate-chat-backend",
+  "version": "1.0.0",
+  "description": "Backend for corporate chat using WebSockets",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "koa": "^2.15.3",
+    "ws": "^8.18.0"
+  }
+}
