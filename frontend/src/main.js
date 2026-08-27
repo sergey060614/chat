@@ -1,9 +1,6 @@
 import './styles.css';
 
-// Настройка адреса: локально или продакшн на Render
-const BACKEND_URL = window.location.hostname === 'localhost'
-  ? 'ws://localhost:7070'
-  : 'wss://://onrender.com'; // Поменяешь после деплоя бэкенда
+const BACKEND_URL = 'ws://localhost:7070'; 
 
 let socket = null;
 let currentUser = null;
